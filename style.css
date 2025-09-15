@@ -1,0 +1,74 @@
+@font-face {
+    font-family: titulo;
+    src: url(Cocogoose-Pro-Darkmode-trial.ttf);
+}
+*{
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family:'Times New Roman', Times, serif;
+    background-color: lightgoldenrodyellow;
+    text-align: center;
+}
+h1{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin: auto;
+    flex-direction: column;
+    font-size: 5.5vw;
+    background-color: rgb(255, 255, 156);
+    width: 40%;
+    border-radius: 15px;
+    box-shadow: 10px 10px 13px 0px rgba(0,0,0,0.75);
+    -webkit-caixa-sombra: 10px 10px 13px 0px rgba(0,0,0,0.75);
+    -moz-caixa-sombra: 10px 10px 13px 0px rgba(0,0,0,0.75);
+}
+main #imagem{
+    display: block;
+    align-items: center;
+    margin: auto;
+}
+#oioi{
+    font-size: 1.4vw;
+    width: 50%;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    margin: auto;
+    background-color: rgb(255, 255, 156);
+    border-radius: 7px;
+    box-shadow: 10px 10px 13px 0px rgba(0,0,0,0.75);
+    -webkit-caixa-sombra: 10px 10px 13px 0px rgba(0,0,0,0.75);
+    -moz-caixa-sombra: 10px 10px 13px 0px rgba(0,0,0,0.75);
+}
+img{
+    height:auto;
+    border-radius: 20px;
+    max-width: 60%;
+
+}
+h2{
+    font-size: 4.5vh;
+}
+h3{
+    font-size: 2.5vh;
+}
+#legado{
+    font-size: 1.4vw;
+    background-color: rgb(255, 255, 156);
+    margin: auto;
+    width: 50%;
+    box-shadow: 10px 10px 13px 0px rgba(0,0,0,0.59);
+    -webkit-caixa-sombra: 10px 10px 13px 0px rgba(0,0,0,0.59);
+    -moz-caixa-sombra: 10px 10px 13px 0px rgba(0,0,0,0.59);  
+    border-radius: 5px;
+}
+hr{
+    height: 4px;
+    background-color: black;
+    border: 1px black;
+    width: 80%;
+    margin: auto;
+}
